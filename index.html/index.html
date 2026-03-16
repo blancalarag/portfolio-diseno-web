@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Diseñadora Web Creativa</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="nav container flex">
+            <div class="logo">Elena Studio.</div>
+            <ul class="nav-links flex">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero flex text-center">
+            <div class="container">
+                <h1 class="hero-title">Diseño Web<br> con Propósito</h1>
+                <p class="hero-subtitle">Transformo ideas complejas en experiencias digitales elegantes y minimalistas.</p>
+                <a href="#proyectos" class="btn">Ver mi trabajo</a>
+            </div>
+        </section>
+
+       <section id="sobre-mi" class="about section-padding container">
+            <div class="grid about-grid">
+                <article class="about-content">
+                    <h2 class="section-title">Sobre mí</h2>
+                    <div class="about-bio">
+                        <img src="../img/perfil.jpg" alt="Retrato de Elena" class="profile-pic">
+                        <div class="about-text">
+                            <p>Soy Elena, una diseñadora web apasionada por el minimalismo funcional. Mi enfoque se centra en crear interfaces que no solo sean visualmente impactantes, sino que también ofrezcan una experiencia de usuario intuitiva y accesible.</p>
+                        </div>
+                    </div>
+
+                    <blockquote class="quote">
+                        "El diseño no es solo lo que se ve y se siente. El diseño es cómo funciona."<br>
+                        <cite>- Steve Jobs</cite>
+                    </blockquote>
+                </article>
+                <div class="about-media">
+                    <video class="showreel" src="../video/reel.mp4" controls loop muted playsinline></video>
+                </div>
+            </div>
+        </section>
+
+        <section id="proyectos" class="projects section-padding container">
+            <h2 class="section-title text-center">Mis Proyectos</h2>
+            <div class="grid projects-grid">
+                <figure class="project-card">
+                    <img src="../img/proyecto-1.jpg" alt="Mockup de rediseño para app de surf" class="img-fluid">
+                    <figcaption>
+                        <h3>Ocean Vibes App</h3>
+                        <p>Rediseño UX/UI y Sistema de Diseño</p>
+                    </figcaption>
+                </figure>
+                <figure class="project-card">
+                    <img src="../img/proyecto-2.jpg" alt="Mockup branding agencia" class="img-fluid">
+                    <figcaption>
+                        <h3>Lumina Branding</h3>
+                        <p>Identidad Visual y Desarrollo Web</p>
+                    </figcaption>
+                </figure>
+                <figure class="project-card">
+                    <img src="../img/proyecto-3.jpg" alt="Pantalla de ecommerce minimalista" class="img-fluid">
+                    <figcaption>
+                        <h3>Knit and Co. E-commerce</h3>
+                        <p>Diseño de Interfaz Minimalista</p>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="servicios" class="services section-padding">
+            <div class="container">
+                <h2 class="section-title text-center">Mis Servicios</h2>
+                <div class="grid services-grid">
+                    <article class="service-item text-center">
+                        <h3>Diseño UX/UI</h3>
+                        <p>Investigación, wireframes y prototipos interactivos de alta fidelidad.</p>
+                    </article>
+                    <article class="service-item text-center">
+                        <h3>Desarrollo Frontend</h3>
+                        <p>Maquetación semántica y accesible con HTML5, CSS3 y JavaScript moderno.</p>
+                    </article>
+                    <article class="service-item text-center">
+                        <h3>Branding Digital</h3>
+                        <p>Creación de identidades visuales que conectan con tu audiencia objetivo.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+       <section id="contacto" class="contact section-padding">
+            <div class="container"> <div class="grid contact-grid">
+                    <div>
+                        <h2 class="section-title">Hablemos</h2>
+                        <p>¿Tienes un proyecto en mente? Rellena el formulario o contáctame directamente.</p>
+                        <address class="contact-info">
+                            <p>Email: <a href="mailto:hola@elenastudio.com">hola@elenastudio.com</a></p>
+                            <p>Teléfono: <a href="tel:+34600000000">+34600000000</a></p>
+                            <p>Estudio: Calle Creatividad 12, Madrid</p>
+                        </address>
+                    </div>
+
+                    <form action="#" class="contact-form flex" method="POST">
+                        <div class="form-group">
+                            <label for="nombre">Nombre</label>
+                            <input type="text" id="nombre" name="nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="mensaje">Mensaje</label>
+                            <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer text-center">
+        <p>&copy; 2026 Elena Studio. Diseñado con pasión.</p>
+    </footer>
+
+</body>
+</html>
